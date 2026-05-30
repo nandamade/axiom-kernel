@@ -387,7 +387,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 For issues, questions, or suggestions:
 - Open an [Issue](https://github.com/yourusername/axiom-kernel/issues)
 - Start a [Discussion](https://github.com/yourusername/axiom-kernel/discussions)
-- Contact: [your-email@example.com]
+- Contact: [hello.akiekano@gmail.com]
 
 ---
 
